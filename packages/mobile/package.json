@@ -48,7 +48,7 @@
     "expo-navigation-bar": "~57.0.3",
     "expo-network": "~57.0.3",
     "expo-notifications": "~57.0.26",
-    "expo-router": "~57.0.32",
+    "expo-router": "~58.1.0",
     "expo-secure-store": "~57.0.4",
     "expo-speech-recognition": "^56.0.1",
     "expo-splash-screen": "~57.0.12",
@@ -103,6 +103,6 @@
     "react-test-renderer": "^19.2.3",
     "sf-symbols-typescript": "^2.2.0",
     "typescript": "~6.0.3",
-    "vitest": "^4.1.10"
+    "vitest": "^5.1.2"
   }
 }
